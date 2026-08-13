@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Viva 98.3 FM - La música romántica que llevas dentro.">
+    <title>Viva 98.3 FM - La música que llevas dentro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body>
+    <div class="floating-hearts" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <header class="topbar">
+      <a class="brand" href="#inicio" aria-label="Viva 98.3 FM">
+        <span class="brand-viva">ViVA</span>
+        <span class="brand-freq">98.3 FM</span>
+      </a>
+
+      <button class="menu-button" type="button" data-menu-button aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" data-main-nav aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a class="active" href="#programacion">Programación</a>
+        <a href="#eventos">Eventos</a>
+        <a href="#hosts">Locutores</a>
+      </nav>
+
+      <nav class="header-actions" aria-label="Acciones principales">
+        <a class="search-link" href="#programacion" aria-label="Buscar programación"></a>
+        <a class="listen-button" href="#en-vivo">
+          <span aria-hidden="true"></span>
+          En Vivo
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-content">
+          <p class="hero-kicker">Música romántica - 24/7 - 98.3 FM</p>
+          <h1 class="hero-title">La Música que <span>Llevas Dentro</span></h1>
+
+          <section class="player" id="en-vivo" aria-label="Reproductor en vivo">
+            <audio data-audio preload="none">
+              <source src="https://stream.zeno.fm/78a5h5mfgg8uv" type="audio/mpeg">
+            </audio>
+
+            <div class="vinyl-disc" aria-hidden="true">
+              <img src="assets/img/viva-logo.png" alt="">
+            </div>
+
+            <div class="player-content">
+              <div class="player-header">
+                <div class="live-label">
+                  <span aria-hidden="true">EN VIVO</span>
+                  <span data-air-state>Al aire</span>
+                </div>
+              </div>
+
+              <div class="player-title">
+                <strong data-current-show>El Desayuno con Aldania Serrano y Jean Carlos</strong>
+              </div>
+
+              <div class="player-body">
+                <button class="play-button" type="button" data-play-button aria-label="Reproducir radio">
+                  <span data-play-icon aria-hidden="true"></span>
+                </button>
+
+                <div class="progress-wrap">
+                  <div class="progress-bar">
+                    <span data-stream-progress></span>
+                  </div>
+                  <small data-player-status>Listo para reproducir</small>
+                </div>
+
+                <label class="volume" aria-label="Volumen">
+                  <span class="volume-icon" aria-hidden="true"></span>
+                  <input data-volume type="range" min="0" max="1" step="0.01" value="0.7">
+                </label>
+              </div>
+
+              <div class="hero-platforms" aria-label="Opciones para escuchar Viva 98.3 FM">
+                <a href="https://viva983fm.com/app/Viva%20App.apk">Android</a>
+                <a href="https://tunein.com/" target="_blank" rel="noreferrer">TuneIn</a>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="section" id="programacion">
+        <div class="section-title">
+          <span class="section-kicker">Lunes a viernes</span>
+          <h1>Programación Diaria</h1>
+          <p>Sintoniza tus programas favoritos durante todo el día.</p>
+        </div>
+        <div class="schedule-grid" data-schedule-list></div>
+      </section>
+
+      <section class="app-banner" id="eventos">
+        <div class="app-copy">
+          <span class="section-kicker light">En tu teléfono</span>
+          <h2>Lleva la música contigo</h2>
+          <p>Descarga nuestra aplicación móvil y no te pierdas ni un minuto de tu programación favorita, estés donde estés.</p>
+          <div class="app-actions">
+            <a href="https://viva983fm.com/app/Viva%20App.apk">
+              <span class="download-mark" aria-hidden="true"></span>
+              <small>Descarga nuestra</small>
+              Aplicación
+            </a>
+          </div>
+        </div>
+
+        <div class="phone-stack" aria-hidden="true">
+          <svg viewBox="0 0 360 180" aria-hidden="true">
+            <path d="M0 92H72L96 42L132 150L166 92H220L242 58L266 122L292 92H360" />
+          </svg>
+        </div>
+      </section>
+
+      <section class="section mini-section" id="hosts">
+        <div class="section-title">
+          <span class="section-kicker">Voces de Viva</span>
+          <h2>Locutores</h2>
+          <p>El staff que acompaña cada bloque de la programación romántica de Viva 98.3 FM.</p>
+        </div>
+        <div class="staff-grid" data-staff-list></div>
+      </section>
+    </main>
+
+    <footer class="footer" id="social">
+      <div>
+        <strong>Viva 98.3 FM</strong>
+        <p class="footer-copy">© 2026 Viva 98.3 FM. Todos los derechos reservados.</p>
+        <div class="icons" aria-label="Plataformas">
+          <a href="https://www.facebook.com/search/top?q=VIVA%20983" target="_blank" rel="noreferrer">FB</a>
+          <a href="https://www.instagram.com/vivaradio98.3/" target="_blank" rel="noreferrer">IG</a>
+          <a href="https://www.tiktok.com/@viva983ni" target="_blank" rel="noreferrer">TK</a>
+        </div>
+      </div>
+
+      <nav>
+        <a href="https://viva983fm.com/app/Viva%20App.apk">Android App</a>
+        <a href="#programacion">Programación</a>
+        <a href="#hosts">Locutores</a>
+      </nav>
+
+      <address class="contact-info">
+        <a href="tel:+50522283683">2228 - 3683</a>
+        <span>/</span>
+        <a href="tel:+50522227584">2222 - 7584</a>
+        <a href="https://www.facebook.com/search/top?q=VIVA%20983" target="_blank" rel="noreferrer">Facebook: VIVA 983</a>
+        <a href="https://www.instagram.com/vivaradio98.3/" target="_blank" rel="noreferrer">Instagram: VIVARADIO98.3</a>
+        <a href="https://www.tiktok.com/@viva983ni" target="_blank" rel="noreferrer">TikTok: VIVA983NI</a>
+      </address>
+    </footer>
+
+    <a class="whatsapp-float" href="https://wa.me/50578649536" target="_blank" rel="noreferrer" aria-label="Escribir por WhatsApp">
+      <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <path d="M16.01 3.2c-7.02 0-12.73 5.62-12.73 12.54 0 2.21.59 4.36 1.71 6.25L3.2 28.8l6.99-1.75a12.9 12.9 0 0 0 5.82 1.41c7.02 0 12.73-5.62 12.73-12.54S23.03 3.2 16.01 3.2Zm0 22.99c-1.86 0-3.68-.49-5.28-1.43l-.38-.22-4.15 1.04 1.08-4.01-.25-.41a10.13 10.13 0 0 1-1.49-5.42c0-5.67 4.7-10.28 10.47-10.28s10.47 4.61 10.47 10.28-4.7 10.45-10.47 10.45Zm5.75-7.72c-.31-.15-1.86-.91-2.15-1.01-.29-.11-.5-.15-.71.15-.21.31-.82 1.01-1 1.22-.18.2-.37.23-.68.08-.31-.15-1.32-.48-2.52-1.54-.93-.82-1.56-1.84-1.74-2.15-.18-.31-.02-.48.14-.63.14-.14.31-.37.47-.55.16-.18.21-.31.31-.52.1-.2.05-.39-.03-.55-.08-.15-.71-1.69-.97-2.31-.25-.6-.51-.52-.71-.53h-.6c-.21 0-.55.08-.84.39-.29.31-1.1 1.06-1.1 2.59s1.13 3.01 1.29 3.22c.16.2 2.22 3.34 5.38 4.68.75.32 1.34.51 1.8.65.76.24 1.45.2 1.99.12.61-.09 1.86-.75 2.12-1.48.26-.73.26-1.36.18-1.49-.08-.12-.29-.2-.61-.35Z" />
+      </svg>
+    </a>
+
+    <script src="assets/js/content.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
